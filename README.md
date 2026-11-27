@@ -2,6 +2,8 @@
 
 Plank is a very simple editor for the plan9 family of systems, it only supports file reading, editing, saving, and nothing much else. It's interface is somewhat similar to xedit, but with three less buttons and no console log in the middle.
 
+![screenshot](plank-mockup.png)
+
 ## Usage
 
 'plank {example file}'
