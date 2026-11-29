@@ -37,7 +37,16 @@ char* context_main[] =
 	"Write to path",
 	"Exit"
 };
-// 0 = Load from path| 1 = Write to path| 2 = Exit|
+/*// 0 = Load from path| 1 = Write to path| 2 = Exit|
+char* r_context_edit[] = 
+{
+	"Copy",
+	"Select all"
+};
+// 0 = Copy| 2 = Select all|
+char* r_context_main = "Exit";
+for future use*/
+
 
 char appname[] = "Plank";
 
@@ -55,6 +64,16 @@ char path[32768];
 /*^The max unsigned value on the Apollo guidance computer, 
 this quite frankly will be a common placeholder number for 
 arrays in plank.*/
+ 
+/*
+colors are:
+filepath back (save rect backeground)= DPalegreyblue
+filebox back (save rect foreground)= white
+border = black
+filebox text = black
+hback (all boxes)= black
+htext (all boxes)= white
+*/
 
 Dir *path_target;
 
@@ -68,6 +87,7 @@ eresized(int new)
 	}
 	/*^Mandatory part of rio-using applications*/
 }
+
 
 void
 act_dump(void)
